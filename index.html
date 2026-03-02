@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สุขสันต์วันเกิดคุณปะป๊ะ ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff9ecf, #ffe6f2);
+    font-family: "Tahoma", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(255,105,180,0.3);
+    max-width: 500px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+    font-size: 40px;
+    color: #d63384;
+}
+
+p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #ff4da6;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e60073;
+    transform: scale(1.05);
+}
+
+.heart {
+    position: fixed;
+    color: #ff1a8c;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes float {
+    from {transform: translateY(100vh);}
+    to {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎉 สุขสันต์วันเกิดคุณปะป๊ะ 🎂</h1>
+
+    <p>
+        มีความสุขมากๆนาจา ❤️<br>
+        ขอบคุณที่ทำงานหนักมาโดยตลอด อิอิ<br>
+        สุขภาพแข็งแรงนะจ๊ะ แก่ขึ้นอีกปีแล้ว<br><br>
+        รวยๆเฮงๆปังจ้าาา
+    </p>
+
+    <button onclick="showMessage()">กดเพื่ออ่านข้อความพิเศษ</button>
+</div>
+
+<script>
+function showMessage() {
+    alert("รักนาจาาา ❤️");
+}
+
+setInterval(function(){
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}, 500);
+</script>
+
+</body>
+</html>
